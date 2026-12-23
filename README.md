@@ -141,6 +141,34 @@ Based on the interviews and secondary research, the team identified four major r
 
 ---
 
+## Project Visuals
+
+### Project Cover
+
+<div align="center">
+<img src="Images/Project-Cover.png" width="85%" />
+</div>
+
+### Meet the Team
+
+<div align="center">
+<img src="Images/Team-Profile.png" width="100%" />
+</div>
+
+### Research Influence Model
+
+<div align="center">
+<img src="Images/Research-Influence-Model.png" width="100%" />
+</div>
+
+### From Burnout to Sustainable Performance
+
+<div align="center">
+<img src="Images/Sustainable-Performance.png" width="100%" />
+</div>
+
+---
+
 ## Project Documentation
 
 All major academic deliverables are available in this repository.
